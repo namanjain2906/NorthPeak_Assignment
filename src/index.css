@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Noto Serif Display", serif;
+  --font-card: "Edu VIC WA NT Hand", serif;
+}
+
+:root{
+  --light-secondary-color: #f4eae4;
+  --light-primary-color: #d0c8bd;
+  --dark-primary-color: #754F4D;
+  --dark-secondary-color: #9B756E;
+  --page-surface: linear-gradient(180deg, var(--light-primary-color) 0%, #dfd8cd 100%);
+  --panel-surface: rgba(253, 233, 227, 0.42);
+  --panel-border: rgba(117, 79, 77, 0.16);
+  --text-primary: #1f1a18;
+  --text-muted: rgba(31, 26, 24, 0.72);
+  --shadow-soft: 0 18px 40px rgba(84, 61, 55, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--text-primary);
+  background: var(--page-surface);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(253, 233, 227, 0.55), transparent 28%),
+    radial-gradient(circle at top right, rgba(155, 117, 110, 0.12), transparent 32%),
+    var(--page-surface);
+}
